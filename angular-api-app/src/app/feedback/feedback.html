@@ -1,0 +1,40 @@
+<section class="feedback-page">
+  <div class="form-card">
+    <h2>Feedback Form</h2>
+    <p>Share your thoughts using the form below. All fields are required.</p>
+
+    <form [formGroup]="feedbackForm" (ngSubmit)="onSubmit()">
+      <label>
+        <span>Name</span>
+        <input type="text" formControlName="name" placeholder="Enter your name" />
+      </label>
+      <div class="error" *ngIf="submitted && name?.invalid">
+        Name is required.
+      </div>
+
+      <label>
+        <span>Email</span>
+        <input type="email" formControlName="email" placeholder="Enter your email address" />
+      </label>
+      <div class="error" *ngIf="submitted && email?.errors">
+        <span *ngIf="email?.errors?.['required']">Email is required.</span>
+        <span *ngIf="email?.errors?.['email']">Email must be valid.</span>
+      </div>
+
+      <label>
+        <span>Message</span>
+        <textarea rows="5" formControlName="message" placeholder="Enter your message"></textarea>
+      </label>
+      <div class="error" *ngIf="submitted && message?.errors">
+        <span *ngIf="message?.errors?.['required']">Message is required.</span>
+        <span *ngIf="message?.errors?.['minlength']">Message must be at least 10 characters.</span>
+      </div>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+
+    <div class="success" *ngIf="successMessage">
+      {{ successMessage }}
+    </div>
+  </div>
+</section>

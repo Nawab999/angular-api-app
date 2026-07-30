@@ -1,0 +1,19 @@
+<div class="app-shell">
+  <header class="app-header">
+    <div class="brand">
+      <div>
+        <h1>Angular API App</h1>
+        <p>Clean routing, API data, and feedback forms.</p>
+      </div>
+    </div>
+    <nav class="app-nav">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/api-data" routerLinkActive="active">API Data</a>
+      <a routerLink="/feedback" routerLinkActive="active">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="app-content">
+    <router-outlet></router-outlet>
+  </main>
+</div>

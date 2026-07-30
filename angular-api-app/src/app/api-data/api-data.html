@@ -1,0 +1,24 @@
+<section class="api-data-page">
+  <div class="page-heading">
+    <h2>API Data Page</h2>
+    <p>Fetching posts from a public API and displaying them in cards.</p>
+  </div>
+
+  <div class="posts-grid">
+    <ng-container *ngIf="posts$ | async as posts; else loading">
+      <article *ngFor="let post of posts" class="post-card">
+        <div class="post-header">
+          <span class="post-id">#{{ post.id }}</span>
+          <h3>{{ post.title }}</h3>
+        </div>
+        <p>{{ post.body }}</p>
+      </article>
+    </ng-container>
+
+    <ng-template #loading>
+      <div class="loading-card">
+        Loading posts...
+      </div>
+    </ng-template>
+  </div>
+</section>

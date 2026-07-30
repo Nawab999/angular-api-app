@@ -1,0 +1,71 @@
+.api-data-page {
+  padding: 24px 0;
+}
+
+.page-heading h2 {
+  margin: 0 0 8px;
+}
+
+.page-heading p {
+  margin: 0;
+  color: #475569;
+}
+
+.posts-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 22px;
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 35px rgba(15, 23, 42, 0.08);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.post-id {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 34px;
+  border-radius: 999px;
+  background: #c7d2fe;
+  color: #312e81;
+  font-weight: 700;
+}
+
+.post-card h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.post-card p {
+  margin: 0;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.loading-card {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  text-align: center;
+  width: 100%;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
+}
